@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://omkareshwarsinha.github.io/kaari-handmade/sitemap.xml

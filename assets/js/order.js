@@ -280,11 +280,13 @@
   function showUploadError(message) {
     if (uploadField) uploadField.classList.add("is-invalid");
     if (uploadError) uploadError.textContent = message;
+    referenceInput.setAttribute("aria-invalid", "true");
     announce(message);
   }
 
   function clearUploadError() {
     if (uploadField) uploadField.classList.remove("is-invalid");
+    referenceInput.setAttribute("aria-invalid", "false");
   }
 
   function handleReference(file) {
@@ -391,6 +393,7 @@
     if (!input) return;
     var field = input.closest(".field");
     if (field) field.classList.toggle("is-invalid", invalid);
+    input.setAttribute("aria-invalid", String(invalid));
   }
 
   function validateStep(step) {
@@ -401,6 +404,7 @@
       var missing = !state.productId || (state.productId === "custom" && !hasIdea);
       productError.hidden = !missing;
       customIdeaField.classList.toggle("is-invalid", state.productId === "custom" && !hasIdea);
+      customIdea.setAttribute("aria-invalid", String(state.productId === "custom" && !hasIdea));
       if (missing) firstInvalid = state.productId === "custom" ? customIdea : productChoices.querySelector(".choose-card");
     }
 
@@ -428,6 +432,7 @@
     if (step === 5) {
       var unconfirmed = !confirmDetails.checked;
       if (confirmField) confirmField.classList.toggle("is-invalid", unconfirmed);
+      confirmDetails.setAttribute("aria-invalid", String(unconfirmed));
       if (unconfirmed) firstInvalid = confirmDetails;
     }
 

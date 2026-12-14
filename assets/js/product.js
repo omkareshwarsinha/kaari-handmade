@@ -32,6 +32,10 @@
   document.title = item.name + " — Kaari Handmade";
   var metaDesc = document.querySelector('meta[name="description"]');
   if (metaDesc) metaDesc.setAttribute("content", item.short + " Handmade to order by Kaari Handmade.");
+  var canonical = document.getElementById("canonicalLink");
+  if (canonical) canonical.href = window.location.origin + window.location.pathname + "?id=" + encodeURIComponent(item.id);
+  var ogUrl = document.querySelector('meta[property="og:url"]');
+  if (ogUrl) ogUrl.setAttribute("content", window.location.origin + window.location.pathname + "?id=" + encodeURIComponent(item.id));
 
   document.getElementById("productName").textContent = item.name;
   document.getElementById("productDesc").textContent = item.description;

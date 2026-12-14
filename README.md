@@ -37,6 +37,8 @@ kaari-handmade/
 ├── credits.html
 ├── 404.html
 ├── .nojekyll                  # tells GitHub Pages to skip Jekyll
+├── robots.txt
+├── sitemap.xml
 ├── README.md
 ├── CREDITS.md
 └── assets/
@@ -163,6 +165,11 @@ https://<github-user>.github.io/kaari-handmade/
 ```
 
 `.nojekyll` is already included so GitHub Pages serves all files as-is.
+
+Canonical URLs, `og:url`, `robots.txt` and `sitemap.xml` currently point at the
+GitHub Pages URL above. Update them (a find-and-replace on
+`https://omkareshwarsinha.github.io/kaari-handmade/`) if the site moves to a
+custom domain.
 
 > Note: if the repository is named `<user>.github.io`, the site is served from
 > the root URL instead of the subpath. All links in the project are relative, so

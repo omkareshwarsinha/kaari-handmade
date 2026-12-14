@@ -9,6 +9,8 @@
   <meta property="og:description" content="Tell us what you have in mind. Five short steps, no account needed.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#F8F4ED">
+  <link rel="canonical" href="https://omkareshwarsinha.github.io/kaari-handmade/custom-order.html">
+  <meta property="og:url" content="https://omkareshwarsinha.github.io/kaari-handmade/custom-order.html">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/pages.css">
@@ -116,10 +118,10 @@
               <h2 class="step__title">What shall we make?</h2>
               <p class="step__lede">Pick a piece from the sample collection, or start from a blank page.</p>
             </div>
-            <div class="choose-grid" id="productChoices" role="group" aria-label="Choose a piece"></div>
+            <div class="choose-grid" id="productChoices" role="group" aria-label="Choose a piece" aria-describedby="productError"></div>
             <div class="field" id="customIdeaField" hidden>
               <label class="field__label" for="customIdea">Tell us what you have in mind</label>
-              <textarea class="textarea" id="customIdea" maxlength="600" placeholder="A gift for a new baby, a sunflower bag, a set of matching coasters…"></textarea>
+              <textarea class="textarea" id="customIdea" maxlength="600" aria-describedby="customIdeaError" placeholder="A gift for a new baby, a sunflower bag, a set of matching coasters…"></textarea>
               <p class="field__hint">A sentence is plenty &mdash; we will work out the details together.</p>
               <p class="field__error" id="customIdeaError">Please describe your idea, even briefly.</p>
             </div>
@@ -181,7 +183,7 @@
             <div class="field">
               <span class="field__label">Reference image <span class="optional">(optional)</span></span>
               <label class="upload" id="uploadZone">
-                <input class="sr-only" id="referenceInput" type="file" accept="image/*">
+                <input class="sr-only" id="referenceInput" type="file" accept="image/*" aria-describedby="uploadError">
                 <svg class="upload__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 16V4m0 0L7 9m5-5l5 5M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 <span class="upload__title">Add a photo of what you love</span>
                 <span class="upload__hint">JPG, PNG, WebP or GIF &middot; up to 8 MB</span>
@@ -206,7 +208,7 @@
               </div>
               <div class="field">
                 <label class="field__label" for="requiredDate">Needed by <span class="optional">(optional)</span></label>
-                <input class="input" id="requiredDate" type="date">
+                <input class="input" id="requiredDate" type="date" aria-describedby="dateError">
                 <p class="field__error" id="dateError">Please choose today or a future date.</p>
               </div>
             </div>
@@ -224,18 +226,18 @@
             <div class="form-grid">
               <div class="field field--full">
                 <label class="field__label" for="customerName">Full name</label>
-                <input class="input" id="customerName" type="text" autocomplete="name" maxlength="120" placeholder="Your name">
+                <input class="input" id="customerName" type="text" autocomplete="name" maxlength="120" aria-describedby="nameError" placeholder="Your name">
                 <p class="field__error" id="nameError">Please tell us your name.</p>
               </div>
               <div class="field field--full">
                 <label class="field__label" for="customerWhatsapp">WhatsApp number</label>
-                <input class="input" id="customerWhatsapp" type="tel" inputmode="tel" autocomplete="tel" maxlength="25" placeholder="+91 98765 43210">
+                <input class="input" id="customerWhatsapp" type="tel" inputmode="tel" autocomplete="tel" maxlength="25" aria-describedby="whatsappError" placeholder="+91 98765 43210">
                 <p class="field__hint">Include your country code so the studio can reply.</p>
                 <p class="field__error" id="whatsappError">Please enter a valid WhatsApp number with country code.</p>
               </div>
               <div class="field field--full">
                 <label class="field__label" for="customerEmail">Email <span class="optional">(optional)</span></label>
-                <input class="input" id="customerEmail" type="email" autocomplete="email" maxlength="160" placeholder="you@example.com">
+                <input class="input" id="customerEmail" type="email" autocomplete="email" maxlength="160" aria-describedby="emailError" placeholder="you@example.com">
                 <p class="field__error" id="emailError">That email address looks incomplete.</p>
               </div>
             </div>
@@ -273,7 +275,7 @@
 
             <div class="field" id="confirmField">
               <label class="checkbox">
-                <input type="checkbox" id="confirmDetails">
+                <input type="checkbox" id="confirmDetails" aria-describedby="confirmError">
                 <span>I understand this is an enquiry, not a confirmed order, and that pricing will be agreed with the studio.</span>
               </label>
               <p class="field__error" id="confirmError">Please tick this box before sending.</p>
