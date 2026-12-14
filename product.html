@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Piece Details — Kaari Handmade</title>
+  <meta name="description" content="Details, colours and customisation options for a handmade crochet piece by Kaari Handmade.">
+  <meta property="og:title" content="Piece Details — Kaari Handmade">
+  <meta property="og:description" content="Handmade crochet, made to order. Choose your colours and start an enquiry.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#F8F4ED">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Kaari Handmade home">
+        <svg class="brand__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <g stroke="currentColor" stroke-width="1.3">
+            <ellipse cx="20" cy="11" rx="4.4" ry="6.4"/>
+            <ellipse cx="20" cy="11" rx="4.4" ry="6.4" transform="rotate(72 20 20)"/>
+            <ellipse cx="20" cy="11" rx="4.4" ry="6.4" transform="rotate(144 20 20)"/>
+            <ellipse cx="20" cy="11" rx="4.4" ry="6.4" transform="rotate(216 20 20)"/>
+            <ellipse cx="20" cy="11" rx="4.4" ry="6.4" transform="rotate(288 20 20)"/>
+            <circle cx="20" cy="20" r="3.1"/>
+          </g>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Kaari</span>
+          <span class="brand__sub">Handmade</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="collection.html">Collection</a></li>
+          <li><a href="custom-order.html">Custom Orders</a></li>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--small btn--solid header-cta" href="custom-order.html">Start an Enquiry</a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <ul>
+        <li style="--i:0"><a href="index.html">Home <span>01</span></a></li>
+        <li style="--i:1"><a href="collection.html">Collection <span>02</span></a></li>
+        <li style="--i:2"><a href="custom-order.html">Custom Orders <span>03</span></a></li>
+        <li style="--i:3"><a href="about.html">Our Story <span>04</span></a></li>
+        <li style="--i:4"><a href="contact.html">Contact <span>05</span></a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a class="btn btn--solid btn--block" href="custom-order.html">Start an Enquiry</a>
+      <div class="mobile-menu__meta">
+        <a href="https://www.instagram.com/thekalaa.kaari/" target="_blank" rel="noopener">@thekalaa.kaari</a>
+        <span>Crochet, made by hand</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <div class="container breadcrumb" style="padding-top:clamp(1.25rem,3vw,2rem)">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="collection.html">Collection</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page" id="crumbName">Piece</span>
+    </div>
+
+    <section class="product-detail" id="productDetail" aria-label="Product details">
+      <div class="container product-detail__grid">
+        <div class="product-detail__media">
+          <div class="product-detail__frame">
+            <img id="productImage" src="assets/img/product-01.jpg" alt="" width="900" height="1125">
+          </div>
+          <div class="product-detail__caption">
+            <span>Sample piece &middot; made by hand</span>
+            <span>Kaari Handmade</span>
+          </div>
+        </div>
+
+        <div class="product-info">
+          <div class="product-info__top">
+            <p class="product-info__cat" id="productCategory"></p>
+            <span class="pill pill--sage" id="productSample" hidden>Sample piece</span>
+          </div>
+          <h1 class="product-info__title" id="productName">Piece</h1>
+          <p class="product-info__desc" id="productDesc"></p>
+          <p class="product-info__price" id="productPrice"></p>
+
+          <div class="option-group">
+            <div class="option-group__head">
+              <span class="option-group__label">Colour</span>
+              <span class="option-group__value" id="colorValue"></span>
+            </div>
+            <div class="chip-row" id="colorOptions" role="group" aria-label="Choose a colour"></div>
+          </div>
+
+          <div class="option-group">
+            <div class="option-group__head">
+              <span class="option-group__label">Size</span>
+              <span class="option-group__value" id="sizeValue"></span>
+            </div>
+            <div class="segmented" id="sizeOptions" role="group" aria-label="Choose a size"></div>
+          </div>
+
+          <div class="option-group">
+            <div class="option-group__head">
+              <span class="option-group__label">Quantity</span>
+            </div>
+            <div class="stepper">
+              <button type="button" id="qtyMinus" aria-label="Decrease quantity">&minus;</button>
+              <input id="qtyInput" type="number" min="1" max="20" value="1" inputmode="numeric" aria-label="Quantity">
+              <button type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+
+          <div class="product-info__actions">
+            <a class="btn btn--solid" id="customiseLink" href="custom-order.html">Custom Order</a>
+            <a class="btn" id="whatsappLink" href="#" target="_blank" rel="noopener" hidden>Enquire on WhatsApp</a>
+          </div>
+          <p class="product-info__note">
+            Every piece is made to order. Final details and pricing are confirmed with you before
+            anything is started. No payment is taken on this website.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container product-detail__related" id="relatedSection" aria-labelledby="relatedTitle" hidden>
+      <div class="related-head">
+        <div class="section-head" style="margin-bottom:0;gap:.5rem">
+          <p class="eyebrow">Keep looking</p>
+          <h2 class="section-title" id="relatedTitle" style="font-size:var(--h3)">More to <em>fall for</em></h2>
+        </div>
+        <a class="link-arrow" href="collection.html">All pieces</a>
+      </div>
+      <div class="related-grid" id="relatedGrid"></div>
+    </section>
+
+    <section class="product-missing container" id="productMissing" hidden>
+      <svg width="64" height="64" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <g stroke="var(--beige)" stroke-width="1.2">
+          <ellipse cx="20" cy="11" rx="4.4" ry="6.4"/>
+          <ellipse cx="20" cy="11" rx="4.4" ry="6.4" transform="rotate(72 20 20)"/>
+          <ellipse cx="20" cy="11" rx="4.4" ry="6.4" transform="rotate(144 20 20)"/>
+          <ellipse cx="20" cy="11" rx="4.4" ry="6.4" transform="rotate(216 20 20)"/>
+          <ellipse cx="20" cy="11" rx="4.4" ry="6.4" transform="rotate(288 20 20)"/>
+          <circle cx="20" cy="20" r="3.1"/>
+        </g>
+      </svg>
+      <h1>This piece slipped off the hook</h1>
+      <p>We could not find that item. It may have been renamed &mdash; the collection has plenty more to explore.</p>
+      <a class="btn btn--solid" href="collection.html">Back to the collection</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <p class="site-footer__wordmark">Kaari <em>Handmade</em></p>
+          <p class="site-footer__blurb">Crochet flowers, plushies, accessories and keepsakes &mdash; made by hand, made to order, made just for you.</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <nav class="site-footer__links" aria-label="Footer">
+            <a href="collection.html">Collection</a>
+            <a href="custom-order.html">Custom Orders</a>
+            <a href="about.html">Our Story</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+        </div>
+        <div>
+          <h2>Elsewhere</h2>
+          <div class="site-footer__links">
+            <a href="https://www.instagram.com/thekalaa.kaari/" target="_blank" rel="noopener">Instagram</a>
+            <a href="contact.html">WhatsApp enquiries</a>
+            <a href="custom-order.html">Start an enquiry</a>
+            <a href="credits.html">Image credits</a>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>&copy; <span data-year>2026</span> Kaari Handmade. All rights reserved.</p>
+        <p>Developed by OmniIntell</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/product.js"></script>
+</body>
+</html>
